@@ -1,0 +1,3 @@
+- smallest unit of text a model processes
+- roughly a word or fragment
+- 
