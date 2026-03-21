@@ -1,3 +1,15 @@
+---
+title: Becoming an Expert Context Engineer
+aliases:
+tags:
+  - guide
+domain: Context Engineering
+type: domain_guide
+related:
+---
+
+---
+
 The field is young enough that there's no canonical curriculum, but the knowledge stacks in a logical order. You build upward from fundamentals — skipping layers creates gaps that show up later when systems behave unexpectedly.
 
 ---
@@ -6,10 +18,10 @@ The field is young enough that there's no canonical curriculum, but the knowledg
 
 Before anything else, you need a working mental model of what's happening under the hood. You don't need to implement a transformer, but you need to understand attention, context windows, and why token position and order matter. Without this, you're tuning knobs you can't see.
 
-- How [[transformers]] work at an intuitive level — [[attention]], [[embeddings]], [[layers]]
-- What a [[context window]] actually is and how models degrade toward the end of long contexts (the "lost in the middle" problem is real and well-documented)
+- How [[transformers]] work at an intuitive level — [[attention]], [[Embeddings]], [[layers]]
+- What a [[Context window]] actually is and how models degrade toward the end of long contexts (the "lost in the middle" problem is real and well-documented)
 - [[Tokenization]] — knowing that whitespace, punctuation, and code tokenize differently than prose affects how you structure inputs
-- How [[instruction-tuned models]] differ from base models in how they weight different parts of context
+- How [[Instruction-tuned models]] differ from base models in how they weight different parts of context
 
 ### Layer 2 — Prompt Engineering Fundamentals
 

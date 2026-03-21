@@ -1,4 +1,12 @@
-
+---
+title: Context and Prompt Engineering
+aliases:
+tags:
+  - guide
+domain: Context Engineering
+type: domain_guide
+related:
+---
 ## Summary
 
 **Prompt engineering** is the craft of designing the instructions, questions, and framing that you send directly to an AI model to elicit better outputs. It's about *what you say and how you say it* within a single interaction. **Context engineering** is a broader discipline focused on what information you put into the context window — not just the prompt itself, but all the surrounding data the model can "see" when generating a response. Think of prompt engineering as a subset of context engineering.
